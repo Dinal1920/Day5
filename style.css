@@ -1,0 +1,69 @@
+/* Body background image */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNuFfHrGTnptXXY3h4P6xCEVqzGoJawF998A&s);
+    background-size: cover;
+    background-position: center;
+    transition: 0.5s;
+}
+
+
+.container {
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height: 150vh;
+}
+    
+
+
+.register-form {
+    background-color:whitesmoke;
+    padding: 40px;
+    width: 320px;
+    border-radius: 10px;
+    
+}
+
+
+.register-form h2 {
+    text-align: center;
+    margin-bottom: 19px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size:larger;
+}
+
+
+.form-group {
+    display: flex;
+    flex-direction:column;
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    margin-bottom: 5px;
+    font-weight: lighter;
+    color:black;
+    font-family: sans-serif;
+}
+
+.form-group input,select 
+{
+    padding: 8px;
+    border-radius: 1px;
+    border:  white;
+}
+
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: blue;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
